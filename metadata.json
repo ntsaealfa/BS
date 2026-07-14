@@ -1,0 +1,6 @@
+{
+  "name": "LBA Business Solutions Hub",
+  "description": "A high-fidelity modern Microsoft SharePoint Online intranet hub for enterprise solutions, metrics, and operations management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
